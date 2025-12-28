@@ -84,7 +84,7 @@ export default function ResultView({
         className="flex flex-col items-center space-y-3 mb-12 md:mb-20"
       >
         <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-zinc-400">
-          ورودی شما
+          حقوق تومانی شما
         </span>
         <div className="flex items-center gap-2">
           <span className="text-xs font-light text-zinc-400">تومان</span>
